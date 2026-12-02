@@ -1,0 +1,280 @@
+.about{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-content: center;
+    min-height: 100vh;
+    width: 750px;
+    margin: 40px auto;
+    border-radius: 8px;
+    text-transform: capitalize;
+    padding-bottom: 350px; /* Video aur Footer ke beech space dene ke liye */
+}
+ .about h3{
+    color:rgb(128, 7, 113);
+    text-align: center;
+    text-transform: capitalize;
+    font-size: 30px;
+    position: relative;
+    top:20px;
+}
+.about p{
+    color:rgb(86, 17, 78);
+    font-size: 20px;
+    text-align: center;
+    text-transform: capitalize;
+    position: relative;
+    top: 30px;
+    font-weight: 600;
+}
+.page .heading,
+.heading{
+    position: relative;
+    top: 20px;
+}
+
+.page .point,
+.point{
+    position: relative;
+    top: 30px;
+}
+.page p{
+    position: relative;
+    top: 50px;
+}
+.page h3{
+    position: relative;
+    top: 60px;
+}
+.page h2{
+    position: relative;
+    top : 60px;
+    text-transform: capitalize;
+    
+}
+.image{
+    width: 750px;
+    height: 750px;
+    transform: none;
+    border-radius: 20px;
+}
+.image:hover{
+    transform: none;
+}
+.images{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    justify-items: center;
+    align-items: center;
+    align-self: center;
+    height:250px;
+    width: 360px;
+    position: relative;
+    top: 40px;
+    left: 7px;
+    display: inline-block;
+    margin: 2px;
+   
+
+}
+
+ .sec1 .h3{
+position: relative;
+top : 80px
+}
+.sec1 .purple{
+position: relative;
+top: 90px;
+}
+.sec1 p{
+position: relative;
+top: 90px
+}
+
+ .para1{
+position: relative;
+top:70px;
+}
+.para1 h2{
+     position: relative;
+     top: 30px;
+} 
+.para2{
+    position: relative;
+    top: 90px
+}
+.para2 h2{
+    position: relative;
+    top: 25px;
+}
+.img{
+    width: 700px;
+    margin: 20px;
+    object-fit: cover;
+    position: relative;
+    top:100px
+}
+.img:hover{
+transform: none;
+}
+.sec3 h3{
+position: relative;
+top: 160px;
+}
+.sec3 h2{
+    position: relative;
+    top: 70px;
+    text-transform: capitalize;
+}
+.sec3 p {position: relative;
+    top: 150px;
+    font-size: 20px;
+    text-shadow: 100px;
+}
+.brand{
+    width: 750px;
+    height: 750px;
+    transform: none;
+    border-radius: 20px;
+}
+.brands img{
+    display: inline-block;
+    height: 250px;
+    width:240px;
+    margin:2px;
+    position: relative;
+    left: 5px;
+    top: 130px;
+    
+}
+.brands:hover{
+    transform: none;
+}
+.sec4 h3{
+    position: relative;
+    top: 170px;
+}
+.sec4 h2{position: relative;
+    top: 160px;
+    text-transform: capitalize;
+}
+.brand{
+    position: relative;
+    top: 180px;
+}
+.sec4 p{
+    position: relative;
+    top: 200px;
+}
+.sec5{
+    position: relative;
+    top: 200px;
+    display: flex;
+    flex-direction: column;
+    margin: 2px;
+    justify-content: center;
+    align-items: center;
+
+}
+.part{
+    font-size: 25px;
+    top: 20px;
+    position: relative;
+    font-weight: 600;
+}
+.sec5 p{
+    position: relative;
+top: 25px;
+}
+.btn{
+    position: relative;
+    top: 40px;
+}
+.btn button{
+    height: 50px;
+    width: 200px;
+    border-radius: 5px;
+    border: none;
+    gap: 10px;
+    font-size: 20px;
+    text-transform: capitalize;
+    font-weight: 600;
+    margin: 10px;
+    background-color: rgba(142, 185, 126, 0.525);
+     cursor: pointer;
+  transition: all ease-in-out 0.15s;
+}
+button:active{
+  transform: scale(0.8,0.8);
+  box-shadow: inset 0 2px 4px rgba(0,0,0,0.2);
+  
+}
+.sec6{
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  top: 250px;
+  margin: 5px;
+}
+.help{
+    display: flex;
+    justify-content: space-between;
+    margin: 5px;
+}
+.help h3{
+    position: relative;
+    left: 2px;
+}
+.help p {
+    position: relative;
+    left: 2px;
+}
+.beauty{
+    display: flex;
+    margin: 5px;
+}
+.beauty h3{
+    position: relative;
+    left: 3px;
+}
+.beauty p{
+    position: relative;
+    left: 2px;
+}
+.secure{
+    display: flex;
+    margin: 5px;
+    position: relative;
+}
+.secure h3{
+    position: relative;
+    left: 2px;
+}
+.secure p{position: relative;
+    left: 2px;
+    
+}
+.sec7 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    margin: 30px auto;
+    text-align: center;
+    top: 220px;
+    position: relative;
+}
+.sec7 h3{
+    font-weight: 900;
+    font-size: 50px;
+}
+.sec7 iframe {
+    max-width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    position: relative;
+    top: 50px;
+    
+}

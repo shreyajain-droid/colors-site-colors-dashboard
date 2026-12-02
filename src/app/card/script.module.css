@@ -1,0 +1,167 @@
+.hair {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    width: 100%;
+    background-color: rgb(248, 193, 193);
+    border-radius: 10px;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.hair h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* 4 products ke baad next line me shift hone ke liye grid */
+.productGrid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    justify-items: center;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    height: 320px;
+    width: 220px;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(249, 248, 248);
+    border-radius: 10px;
+    padding: 10px;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.container img,
+.hair img {
+    height: 148px;
+    width: 190px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.offer {
+    position: relative;
+    bottom: 15px;
+    color: black;
+    background-color: white;
+    width: 140px;
+    text-align: center;
+    font-size: 12px;
+    border-radius: 20px;
+    height: 20px;
+   
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.container h3,
+.hair h3 {
+    font-size: 13px;
+    margin: 4px 0;
+  
+}
+
+.container h2,
+.hair h2 {
+    font-size: 16px;
+    margin: 4px 0;
+}
+
+.container h2 del,
+.hair h2 del {
+    color: #888;
+    font-size: 13px;
+}
+
+.container button,
+.hair button,
+.addBtn {
+    color: black;
+    background-color: white;
+    border: 1px solid rgb(222, 176, 176);
+    border-radius: 20px;
+    height: 28px;
+    width: 120px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.container button:hover,
+.hair button:hover,
+.addBtn:hover {
+    background-color: #f0f0f0;
+}
+
+.qtyControl {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 5px;
+}
+
+.qtyControl button {
+    width: 28px;
+    height: 28px;
+    padding: 0;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.qtyControl span {
+    font-size: 16px;
+    font-weight: 600;
+    color: #333;
+}
+
+.cartLink {
+    display: inline-block;
+    align-self: center;
+    margin: 30px auto 10px auto;
+    padding: 10px 24px;
+    background-color: #333;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: background-color 0.2s;
+}
+
+.cartLink:hover {
+    background-color: #914a4a;
+}
+
+/* Responsive: screen size chhota hone par columns automatically adjust honge */
+@media (max-width: 1024px) {
+    .productGrid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .productGrid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .productGrid {
+        grid-template-columns: 1fr;
+    }
+}
+.cartLink{
+    background-color: rgb(173, 95, 95);
+    text-transform: capitalize;
+    color: rgb(67, 35, 35);
+}

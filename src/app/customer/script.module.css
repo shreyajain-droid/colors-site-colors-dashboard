@@ -1,0 +1,36 @@
+.container {
+  overflow: hidden;
+  margin: 20px;
+  padding: 10px;
+}
+
+.container h1 {
+  margin-bottom: 20px;
+  color: #333;
+  text-align: center;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  border: 1px solid #6a6767;
+  
+}
+.tablehead th{
+    align-items: center;
+    justify-content: center;
+    padding:10px;
+    background-color: rgb(243, 159, 173);
+}
+.tbody td{
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 10px;
+}
+.tbody tr:nth-child(odd){
+    background-color: rgb(238, 173, 173);
+}
+.tbody tr:nth-child(even){
+    background-color:#e9dcca;
+}

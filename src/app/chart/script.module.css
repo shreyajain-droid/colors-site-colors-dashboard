@@ -1,0 +1,11 @@
+.chart{
+    min-width: 50vw;
+    height: 500px;
+    background-color: #bca7a7;
+    padding: 20px;
+    border-radius: 10px;
+    font-size: 20px;
+text-align: center;
+}   
+
+

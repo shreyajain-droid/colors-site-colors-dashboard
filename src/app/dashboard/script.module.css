@@ -1,0 +1,134 @@
+.container{
+  overflow-x: hidden;
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+}
+.header{
+  background-color: rgb(232, 227, 220);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  width: 180px;
+  flex-shrink: 0;
+  min-height: 100vh;
+  height: auto;
+  font-size: 22px;
+  gap: 60px;
+  padding-top: 30px;
+}
+.search{
+  height: 50px;
+  width: 20%;
+  border-radius: 10px;
+  border-style: none;
+  padding: 10px 10px;
+  background-color: #D6C6B5;
+  font-size: 20px;
+  font-weight: bold;
+}
+.search::placeholder{
+  color: #322525;
+}
+.search:focus{
+  outline: none;
+}
+.search:hover{
+  background-color: #f3c08a;
+}
+.link{
+  text-transform: capitalize;
+  font-size: 22px;
+  color: #322525;
+}
+.main{
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 5px 10px;
+  overflow-y: auto;
+}
+.dashboard {
+  display: flex;
+  padding: 20px ;
+  gap: 20px;
+  align-items: center;
+  flex-direction: row;
+  justify-content: space-between;
+  font-size: 20px;
+  text-transform: capitalize;
+  width: 100%;
+}
+.card{
+ 
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 60px;
+}
+.cardsContainer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  padding: 20px;
+
+}
+.bar{
+  display: flex;
+justify-content: space-between;
+  flex-wrap: wrap;
+  position: relative;
+  padding-left: 20px;
+}
+.img {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+.h5{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+.admin {
+  position: relative; 
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  background-color: rgb(245, 187, 166);
+  border-radius: 10px;
+  padding: 10px 15px;
+  gap: 12px;
+
+}
+.role {
+  display: none; 
+  position: absolute;
+  top: 100%;
+  right: 0;            
+  min-width: 220px;   
+  width: max-content;
+  background: rgb(217, 214, 214);
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 12px;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.15);
+  z-index: 100;
+  margin-top: 8px;
+}
+.p {
+  font-size: 14px;
+  color: #333;
+  margin: 6px 0;
+  text-transform: none;
+  text-align: left;
+}
+.admin:hover .role {
+  display: block;
+}

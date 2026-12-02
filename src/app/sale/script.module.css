@@ -1,0 +1,75 @@
+.container {
+  padding: 20px;
+}
+
+.container h1 {
+  margin-bottom: 20px;
+  color: #333;
+  text-align: center;
+}
+
+.cardWrapper {
+  display: grid;
+ grid-template-columns: repeat(2, 1fr);
+  gap: 60px;
+  padding: 50px 250px;
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
+}
+
+.card {
+  width: 400px;
+  height: 200px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(to left, #050755, #023e8a, #0077b6);
+  color: white;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+}
+
+.card1 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.card2 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 20px;
+}
+
+.count {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.select {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  background-color: rgba(255, 255, 255, 0.2);
+  color: white;
+  cursor: pointer;
+  outline: none;
+  font-size: 14px;
+}
+
+.select option {
+  background-color: #023e8a;
+  color: white;
+}
+
+.p {
+  text-align: right;
+  padding: 10px 20px 16px 20px;
+  font-size: 20px;
+  font-weight: 600;
+  color: #90e0ef;
+}

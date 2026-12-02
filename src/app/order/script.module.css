@@ -1,0 +1,126 @@
+.container{
+
+    overflow: hidden;
+    margin: 10px;
+    padding: 20px;
+}
+.table{
+    width: 100%;
+    border-collapse: collapse;
+    align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+}
+.table:hover{
+    cursor: pointer;
+    
+}
+.head .th{
+   text-align:center;
+   padding: 12px;
+   font-size: 20px;
+   background-color:#be6008 ;
+   
+}
+.body tr:nth-child(even){
+    background-color:#cfab8d;
+}
+.body tr:nth-child(odd){
+    background-color: #ddbfa5;
+}
+
+.body .td{
+    text-align: center;
+    padding: 12px;
+    font-weight: 600;
+}
+    
+.img {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.userCell {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+}
+
+.name {
+  font-weight: 600;
+}
+
+
+.select {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #77512d;
+  background-color: white;
+  color: #333;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.select:hover {
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.statusSelect {
+  color: white !important;
+  border: none;
+  text-align: center;
+}
+
+.delivered {
+  background-color: #2e7d32;
+}
+
+.pending {
+  background-color: #ed6c02;
+}
+
+.shipped {
+  background-color: #0288d1;
+}
+
+.cancelled {
+  background-color: #d32f2f;
+}
+
+.thContent {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.filterSelect {
+  padding: 4px 6px;
+  border-radius: 4px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  background-color: #5c3e21;
+  color: white;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 500;
+  outline: none;
+}
+
+.filterSelect option {
+  background-color: #8b5e34;
+  color: white;
+}
+
+.emptyMsg {
+  padding: 40px;
+  font-size: 18px;
+  color: #777;
+  text-align: center;
+  font-weight: 600;
+}

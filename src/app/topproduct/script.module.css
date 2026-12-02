@@ -1,0 +1,37 @@
+.container{
+    margin: 10px;
+    padding: 20px;
+}
+.h1{
+    text-align: center;
+    color: rgb(115, 94, 94);
+}
+.table{
+    border: 1px solid plum;
+width: 100%;
+border-collapse: collapse;
+}
+
+.img{
+    height: 40px;
+    width: 40px;
+    border-radius: 50%;
+}
+.head th{
+    background-color:#f1c0e8 ;
+    padding: 10px;
+    font-size: 20px;
+    color: blueviolet;
+
+}
+tr:nth-child(even){
+    background-color: #ffd6ff;
+}
+tr:nth-child(odd){
+    background-color: #f7b4f7;
+}
+.body{
+    justify-content: space-around;
+    text-align: center;
+    padding: 10px;
+}

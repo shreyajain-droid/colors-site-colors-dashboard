@@ -1,0 +1,60 @@
+.chartWrapper{
+    display :flex;
+    flex-direction: column  ;
+      height :600px;
+    width :400px;
+    border: 1px solid black;
+    padding: 20px;
+    background-color: #f7b1b0;
+    border-radius: 10px;
+   
+    border-color: #f7b1b0;
+}
+.cost{
+    position: relative;
+    bottom: 170px;
+    text-align: center;
+    font-weight: 600;
+    color:rgb(115, 120, 120);
+   
+}
+.cost p{
+    font-size: 24px;
+}
+.des{position: relative;
+    text-align: center;
+    color: rgb(105, 79, 61);
+    font-size: 22px;
+     bottom: 150px;
+     text-transform: capitalize;
+}
+.target{
+    height: 100px;
+    width: 220px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    font-size: 24px;
+    background-color: #d88180;
+    border-radius: 10px;
+}
+.revenue{
+  height: 100px;
+    width: 220px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    font-size: 24px;
+    background-color: #d88180;
+    border-radius: 10px;
+}
+.card{
+    display: flex;
+    gap: 20px;
+    position: relative;
+    bottom: 130px;
+}
